@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Beyond the Floor</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #194b70;
+    background: #e5f7f5;
+}
+
+nav {
+    padding: 20px;
+    text-align: center;
+    background: #e5f7f5;
+}
+
+nav a {
+    color: #194b70;
+    text-decoration: none;
+    margin: 8px;
+    font-size: 13px;
+}
+
+.hero {
+    background: linear-gradient(to right, #071b39, #245b82, #70c8c5, #a28dc8, #e8b2d0);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero img {
+    width: 280px;
+    max-width: 85%;
+    display: block;
+    margin: 0 auto 20px;
+}
+
+section {
+    padding: 55px 9%;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+}
+
+h2 {
+    text-align: center;
+    font-size: 32px;
+}
+
+.about {
+    background: #e5f7f5;
+}
+
+.services {
+    background: white;
+}
+
+.initiatives {
+    background: #e5f7f5;
+}
+
+.contact {
+    background: white;
+}
+
+.card {
+    background: #eaf8f6;
+    padding: 25px;
+    margin: 15px 0;
+    border-radius: 12px;
+}
+
+footer {
+    background: linear-gradient(to right, #071b39, #245b82, #70c8c5, #a28dc8, #e8b2d0);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+input, textarea, select {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    box-sizing: border-box;
+    border: 1px solid #c9e2e1;
+    border-radius: 7px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    height: 120px;
+}
+
+button {
+    background: #a58bc9;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 25px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#about">ABOUT</a>
+    <a href="#services">SERVICES</a>
+    <a href="#initiatives">INITIATIVES</a>
+    <a href="#contact">CONTACT</a>
+</nav>
+
+<div class="hero">
+
+    <img src="logo.png" alt="Beyond the Floor logo"
+         onerror="this.style.display='none'">
+
+    <h1>BEYOND THE FLOOR</h1>
+
+    <h3>Where Dialogue Becomes Action.</h3>
+
+</div>
+
+<section class="about" id="about">
+
+    <h2>About Us</h2>
+
+    <p>
+        We connect people, organisations and corporate partners
+        looking to make a difference through meaningful
+        collaborations and humanitarian initiatives.
+    </p>
+
+    <p><strong>Founder — Rahaf Hekmat Jamal</strong></p>
+
+    <p>
+        Through my experience as a Model United Nations delegate,
+        I noticed that while conferences bring young people
+        together to discuss humanitarian issues they are deprived 
+      of the opportunities to contribute by means of action firsthand.
+    </p>
+
+    <p>
+        Beyond the Floor aims to bridge that gap by creating
+        connections and opportunities that allow individuals
+        to use their skills, support and resources towards
+        meaningful causes.
+    </p>
+
+    <p>
+        Having previously organised a donation drive for
+        Dar Al Hanan Cancer Association and spoken with people
+        involved in its work, I became more aware of the
+        challenges organisations face in finding donors,
+        sponsors and corporate partners.
+    </p>
+
+    <p>
+        I hope to connect organisations with businesses seeking
+        meaningful community involvement, positive visibility
+        and opportunities to demonstrate corporate social
+        responsibility.
+    </p>
+
+</section>
+
+<section class="services" id="services">
+
+    <h2>Our Services</h2>
+
+    <div class="card">
+        <h3>Strategic Partnerships</h3>
+        <p>
+            Connecting businesses and organisations through
+            shared interests and opportunities.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Project Coordination</h3>
+        <p>
+            Supporting the planning and coordination of
+            collaborative campaigns and projects.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>CSR Collaboration</h3>
+        <p>
+            Helping businesses explore meaningful opportunities
+            for community involvement.
+        </p>
+    </div>
+
+</section>
+
+<section class="initiatives" id="initiatives">
+
+    <h2>Our Initiatives</h2>
+
+    <p>
+        We aim to develop and coordinate community-focused
+        initiatives through collaboration between people,
+        organisations and businesses.
+    </p>
+
+    <p>
+        Through shared expertise, purposeful projects and
+        meaningful partnerships, we hope to create opportunities
+        for positive community impact.
+    </p>
+
+</section>
+
+<section class="contact" id="contact">
+
+    <h2>Get in Touch</h2>
+
+    <p>
+        Have an idea, a project or an opportunity to collaborate?
+        We'd love to hear from you.
+    </p>
+
+    <form name="collaboration" method="POST" data-netlify="true">
+
+        <input type="hidden" name="form-name" value="collaboration">
+
+        <input type="text" name="organisation"
+               placeholder="Organisation / Company" required>
+
+        <input type="text" name="name"
+               placeholder="Your Name" required>
+
+        <input type="email" name="email"
+               placeholder="Email Address" required>
+
+        <select name="collaboration-type">
+            <option value="">Type of Collaboration</option>
+            <option>Strategic Partnerships</option>
+            <option>Project Coordination</option>
+            <option>CSR Collaboration</option>
+            <option>Community Initiatives</option>
+            <option>Other</option>
+        </select>
+
+        <textarea name="message"
+                  placeholder="Tell us about your idea..."
+                  required></textarea>
+
+        <button type="submit">SEND AN ENQUIRY</button>
+
+    </form>
+
+</section>
+
+<footer>
+
+    <h3>BEYOND THE FLOOR</h3>
+
+    <p>Where Dialogue Becomes Action.</p>
+
+    <p>OMAN</p>
+
+    <p>© 2026 Beyond the Floor</p>
+
+</footer>
+
+</body>
+</html>
