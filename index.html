@@ -41,6 +41,69 @@ nav a {
     margin: 0 auto 20px;
 }
 
+/* WHAT'S ON SECTION */
+
+.whats-on {
+    display: flex;
+    padding: 0;
+    min-height: 260px;
+    background: #245b82;
+    color: white;
+}
+
+.whats-on-photo {
+    width: 25%;
+    flex-shrink: 0;
+}
+
+.whats-on-photo img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.whats-on-content {
+    width: 75%;
+    padding: 40px 7%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.whats-on-label {
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.whats-on-content h2 {
+    text-align: left;
+    font-size: 30px;
+    margin: 0 0 10px;
+}
+
+.whats-on-content p {
+    line-height: 1.7;
+    max-width: 550px;
+}
+
+.event-button {
+    display: inline-block;
+    align-self: flex-start;
+    margin-top: 12px;
+    padding: 13px 25px;
+    background: #a58bc9;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+/* EXISTING SECTIONS */
+
 section {
     padding: 55px 9%;
 }
@@ -107,6 +170,29 @@ button {
     border-radius: 25px;
 }
 
+/* MOBILE LAYOUT */
+
+@media (max-width: 650px) {
+
+    .whats-on {
+        flex-direction: column;
+    }
+
+    .whats-on-photo {
+        width: 100%;
+        height: 190px;
+    }
+
+    .whats-on-content {
+        width: 100%;
+        padding: 35px 8%;
+    }
+
+    .whats-on-content h2 {
+        font-size: 27px;
+    }
+}
+
 </style>
 </head>
 
@@ -118,6 +204,34 @@ button {
     <a href="#initiatives">INITIATIVES</a>
     <a href="#contact">CONTACT</a>
 </nav>
+
+<!-- WHAT'S ON -->
+
+<div class="whats-on">
+
+    <div class="whats-on-photo">
+        <img src="shore-photo.jpg" alt="Beyond the Shore beach initiative">
+    </div>
+
+    <div class="whats-on-content">
+
+        <div class="whats-on-label">WHAT'S ON</div>
+
+        <h2>Beyond the Shore</h2>
+
+        <p>
+            Keep our oceans clean. Join us for a community
+            beach clean-up bringing people together through
+            environmental action, creativity and connection.
+        </p>
+
+        <a href="events.html" class="event-button">
+            EXPLORE THE EVENT
+        </a>
+
+    </div>
+
+</div>
 
 <div class="hero">
 
@@ -145,8 +259,8 @@ button {
     <p>
         Through my experience as a Model United Nations delegate,
         I noticed that while conferences bring young people
-        together to discuss humanitarian issues they are deprived 
-      of the opportunities to contribute by means of action firsthand.
+        together to discuss humanitarian issues they are deprived
+        of the opportunities to contribute by means of action firsthand.
     </p>
 
     <p>
@@ -157,8 +271,8 @@ button {
     </p>
 
     <p>
-        Having previously organised donation campaigns, awareness and blood donation 
-        intiatives I've had the opportunity to speak with people involved in its work, 
+        Having previously organised donation campaigns, awareness and blood donation
+        intiatives I've had the opportunity to speak with people involved in its work,
         and I became more aware of the challenges organisations face in finding donors,
         sponsors and corporate partners.
     </p>
@@ -231,35 +345,35 @@ button {
 
     <form id="collaboration">
 
-    <input type="text" id="organisation"
-           placeholder="Organisation / Company" required>
+        <input type="text" id="organisation"
+               placeholder="Organisation / Company" required>
 
-    <input type="text" id="name"
-           placeholder="Your Name" required>
+        <input type="text" id="name"
+               placeholder="Your Name" required>
 
-    <input type="email" id="email"
-           placeholder="Email Address" required>
+        <input type="email" id="email"
+               placeholder="Email Address" required>
 
-    <select id="collaboration-type" required>
-        <option value="">Type of Collaboration</option>
-        <option>Strategic Partnerships</option>
-        <option>Project Coordination</option>
-        <option>CSR Collaboration</option>
-        <option>Community Initiatives</option>
-        <option>Other</option>
-    </select>
+        <select id="collaboration-type" required>
+            <option value="">Type of Collaboration</option>
+            <option>Strategic Partnerships</option>
+            <option>Project Coordination</option>
+            <option>CSR Collaboration</option>
+            <option>Community Initiatives</option>
+            <option>Other</option>
+        </select>
 
-    <textarea id="message"
-              placeholder="Tell us about your idea..."
-              required></textarea>
+        <textarea id="message"
+                  placeholder="Tell us about your idea..."
+                  required></textarea>
 
-    <button type="submit">SEND AN ENQUIRY</button>
+        <button type="submit">SEND AN ENQUIRY</button>
 
-    <p style="font-size: 12px; color: #78949a; text-align: center; margin-top: 12px;">
-        Please remember to send your email to complete your enquiry.
-    </p>
+        <p style="font-size: 12px; color: #78949a; text-align: center; margin-top: 12px;">
+            Please remember to send your email to complete your enquiry.
+        </p>
 
-</form>
+    </form>
 
 </section>
 
@@ -274,7 +388,7 @@ button {
     <p>© 2026 Beyond the Floor</p>
 
 </footer>
-    
+
 <script>
 document.getElementById("collaboration").addEventListener("submit", function(event) {
     event.preventDefault();
@@ -300,5 +414,6 @@ document.getElementById("collaboration").addEventListener("submit", function(eve
         "&body=" + encodeURIComponent(body);
 });
 </script>
+
 </body>
 </html>
